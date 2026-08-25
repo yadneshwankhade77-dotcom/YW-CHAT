@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YW.chat - Advanced Chat Interface</title>
+    <link rel="stylesheet" href="yw-chat-style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-title">YW.chat</div>
+                <div class="sidebar-subtitle">Personal Assistant</div>
+            </div>
+
+            <div class="user-section">
+                <label class="user-label">Your Name</label>
+                <input type="text" class="user-input" id="userName" placeholder="tell me your name">
+                <button class="save-name-btn" onclick="saveName()">Save Name</button>
+            </div>
+
+            <button class="new-chat-btn" onclick="startNewChat()">+ New Chat</button>
+
+            <div class="chat-history" id="chatHistory"></div>
+
+            <div class="sidebar-footer">
+                <div><span class="status-indicator connected" id="statusIndicator"></span>Ready</div>
+                <div style="margin-top: 8px;">Chats: <span id="chatCount">0</span></div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="chat-container" id="chatContainer"></div>
+
+            <div class="input-section">
+                <div class="input-wrapper">
+                    <textarea class="input-field" id="userInput" placeholder="what's on your mind?" rows="1"></textarea>
+                    <button class="send-btn" onclick="sendMessage()" id="sendBtn">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="yw-chat-script.js"></script>
+</body>
+</html>
